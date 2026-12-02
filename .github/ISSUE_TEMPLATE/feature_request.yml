@@ -32,6 +32,7 @@ body:
         - ataccama
         - atlan
         - bigquery
+        - celonis
         - cube
         - databricks
         - dbt
@@ -51,6 +52,7 @@ body:
         - relationalai
         - salesforce
         - sigma
+        - slayer
         - snowflake
         - solid
         - tableau
